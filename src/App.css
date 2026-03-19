@@ -1,38 +1,101 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.header {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+
+
+.navWrapper{
+  display: flex;
+gap: 30px;
+margin: 10px;
+padding: 10px;
+background-color: yellow;
+border-radius: 10px;
+height: 30px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.linkTab {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.cartContainer{
+  height: 300px;
+  width: 300px;
+  margin: 15px;
+  padding:10px
+}
+
+.productListWrapper{
+  height: 100%;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.productDetails{
+  display: flex;
+ gap: 32px;
+ margin: 5px;
+}
+
+.productImg{
+  height: 200px;
+  width: 200px;
+}
+
+.loadingWrapper{
+  display: flex;
+  justify-content: center;
+}
+
+.orderFormContainer{
+  height: 300px;
+  width: auto;
+  margin: 60px 20px;
+  background-color: antiquewhite;
+  padding:20px;
+}
+
+.CartWrapperContainer{
+  height: 100%;
+  display: flex;
+  width: auto;
+  flex-wrap: wrap;
+}
+
+.cartBox{
+  min-height: 300px;
+}
+.inputWrapper{
+  margin: 8px;
+  padding: 8px;
+}
+
+.btn{
+  margin-left: 100px;
+}
+
+.input {
+  margin-left: 5px;
+}
+
+.OrderDetailsContainer{
+ height: 100%;
+  width: auto;
+  margin: 20px;
+  background-color: antiquewhite;
+  padding:20px;
+}
+
+.orderDetailsWrapper{
+  margin: 20px;
+  padding: 20px;
+}
+
+
+.ItemList { 
+  margin: 10px 20px;
+  padding: 20px;
 }
